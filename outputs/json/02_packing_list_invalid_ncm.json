@@ -1,0 +1,37 @@
+{
+  "source_file": "02_packing_list_invalid_ncm.pdf",
+  "document_type": "PACKING_LIST",
+  "compliance": {
+    "status": "REJECTED",
+    "violations": [
+      {
+        "rule_id": "DET-001",
+        "description": "Item 'Rubber Hoses': NCM '4009.11' inválido. Deve ter exatamente 8 dígitos.",
+        "is_critical": true
+      }
+    ]
+  },
+  "document_data": {
+    "header": {
+      "issuer": null,
+      "date": "2024-04-10",
+      "po_number": "PO-2024-1002"
+    },
+    "items": [
+      {
+        "description": "Rubber Hoses",
+        "qty": 200.0,
+        "ncm": "4009.11",
+        "weight_kg": 150.0
+      },
+      {
+        "description": "Filters",
+        "qty": 100.0,
+        "ncm": "8421.29.90",
+        "weight_kg": 80.0
+      }
+    ],
+    "total_weight_kg": 230.0,
+    "total_qty": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source_file": "04_packing_list_multiple_errors.pdf",
+  "document_type": "PACKING_LIST",
+  "compliance": {
+    "status": "REJECTED",
+    "violations": [
+      {
+        "rule_id": "DET-001",
+        "description": "Item 'Plastic Pallets': NCM '3923.90' inválido. Deve ter exatamente 8 dígitos.",
+        "is_critical": true
+      },
+      {
+        "rule_id": "DET-003",
+        "description": "Divergência de peso: Declarado 4500.0kg, Calculado dos itens 450.0kg.",
+        "is_critical": true
+      }
+    ]
+  },
+  "document_data": {
+    "header": {
+      "issuer": null,
+      "date": "2024-04-10",
+      "po_number": "PO-2024-1004"
+    },
+    "items": [
+      {
+        "description": "Plastic Pallets",
+        "qty": 50.0,
+        "ncm": "3923.90",
+        "weight_kg": 400.0
+      },
+      {
+        "description": "Nylon Ropes",
+        "qty": 100.0,
+        "ncm": "5607.50.11",
+        "weight_kg": 50.0
+      }
+    ],
+    "total_weight_kg": 4500.0,
+    "total_qty": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source_file": "sample_packing_list.pdf",
+  "document_type": "PACKING_LIST",
+  "compliance": {
+    "status": "APPROVED",
+    "violations": []
+  },
+  "document_data": {
+    "header": {
+      "issuer": null,
+      "date": "2024-03-15",
+      "po_number": "PO-2024-0891"
+    },
+    "items": [
+      {
+        "description": "Valve",
+        "qty": 500.0,
+        "ncm": "8481.20.90",
+        "weight_kg": 250.0
+      }
+    ],
+    "total_weight_kg": null,
+    "total_qty": null
+  }
+}

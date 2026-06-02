@@ -1,0 +1,31 @@
+{
+  "source_file": "01_packing_list_valid.pdf",
+  "document_type": "PACKING_LIST",
+  "compliance": {
+    "status": "APPROVED",
+    "violations": []
+  },
+  "document_data": {
+    "header": {
+      "issuer": null,
+      "date": "2024-04-10",
+      "po_number": "PO-2024-1001"
+    },
+    "items": [
+      {
+        "description": "Steel Pipes",
+        "qty": 100.0,
+        "ncm": "7304.19.00",
+        "weight_kg": 5000.0
+      },
+      {
+        "description": "Valves",
+        "qty": 50.0,
+        "ncm": "8481.80.99",
+        "weight_kg": 250.0
+      }
+    ],
+    "total_weight_kg": 5250.0,
+    "total_qty": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source_file": "03_packing_list_weight_divergence.pdf",
+  "document_type": "PACKING_LIST",
+  "compliance": {
+    "status": "REJECTED",
+    "violations": [
+      {
+        "rule_id": "DET-003",
+        "description": "Divergência de peso: Declarado 2000.0kg, Calculado dos itens 1500.0kg.",
+        "is_critical": true
+      }
+    ]
+  },
+  "document_data": {
+    "header": {
+      "issuer": null,
+      "date": "2024-04-10",
+      "po_number": "PO-2024-1003"
+    },
+    "items": [
+      {
+        "description": "Copper Wires",
+        "qty": 1000.0,
+        "ncm": "8544.49.00",
+        "weight_kg": 1200.0
+      },
+      {
+        "description": "Connectors",
+        "qty": 500.0,
+        "ncm": "8536.90.90",
+        "weight_kg": 300.0
+      }
+    ],
+    "total_weight_kg": 2000.0,
+    "total_qty": null
+  }
+}
